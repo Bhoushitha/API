@@ -40,6 +40,22 @@ functions:
           path: users/{id}
           method: GET
           cors: true
+  countriesApi:
+    handler: countries.handler
+    description: Handles GET /countries and GET /countries/{id}
+    events:
+
+      # GET /countries
+      - http:
+          path: countries
+          method: GET
+          cors: true
+
+      # GET /countries/{id}
+      - http:
+          path: countries/{id}
+          method: GET
+          cors: true
 
 plugins:
   - serverless-offline          # local testing
@@ -58,3 +74,4 @@ package:
     - 'index.js'
     - 'users.json'
     - 'package.json'
+    - 'countries.json'

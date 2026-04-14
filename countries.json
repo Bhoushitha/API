@@ -1,0 +1,94 @@
+{
+  "countries": [
+    {
+      "id": 1,
+      "name": "India",
+      "code": "IN",
+      "capital": "New Delhi",
+      "currency": "INR",
+      "population": 1400000000,
+      "continent": "Asia"
+    },
+    {
+      "id": 2,
+      "name": "United States",
+      "code": "US",
+      "capital": "Washington, D.C.",
+      "currency": "USD",
+      "population": 331000000,
+      "continent": "North America"
+    },
+    {
+      "id": 3,
+      "name": "United Kingdom",
+      "code": "GB",
+      "capital": "London",
+      "currency": "GBP",
+      "population": 67000000,
+      "continent": "Europe"
+    },
+    {
+      "id": 4,
+      "name": "Australia",
+      "code": "AU",
+      "capital": "Canberra",
+      "currency": "AUD",
+      "population": 26000000,
+      "continent": "Oceania"
+    },
+    {
+      "id": 5,
+      "name": "Canada",
+      "code": "CA",
+      "capital": "Ottawa",
+      "currency": "CAD",
+      "population": 38000000,
+      "continent": "North America"
+    },
+    {
+      "id": 6,
+      "name": "Germany",
+      "code": "DE",
+      "capital": "Berlin",
+      "currency": "EUR",
+      "population": 83000000,
+      "continent": "Europe"
+    },
+    {
+      "id": 7,
+      "name": "France",
+      "code": "FR",
+      "capital": "Paris",
+      "currency": "EUR",
+      "population": 67000000,
+      "continent": "Europe"
+    },
+    {
+      "id": 8,
+      "name": "Japan",
+      "code": "JP",
+      "capital": "Tokyo",
+      "currency": "JPY",
+      "population": 125000000,
+      "continent": "Asia"
+    },
+    {
+      "id": 9,
+      "name": "Brazil",
+      "code": "BR",
+      "capital": "Brasília",
+      "currency": "BRL",
+      "population": 213000000,
+      "continent": "South America"
+    },
+    {
+      "id": 10,
+      "name": "South Africa",
+      "code": "ZA",
+      "capital": "Pretoria",
+      "currency": "ZAR",
+      "population": 60000000,
+      "continent": "Africa"
+    }
+  ]
+}
