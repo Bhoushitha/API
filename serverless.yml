@@ -1,0 +1,60 @@
+service: users-api
+
+frameworkVersion: '3'
+
+provider:
+  name: aws
+  runtime: nodejs22.x
+  region: ap-south-1        # Mumbai - closest to Hyderabad
+  stage: ${opt:stage, 'dev'}
+  memorySize: 128
+  timeout: 10
+  environment:
+    NODE_ENV: ${opt:stage, 'dev'}
+
+  # IAM permissions for Lambda
+  iam:
+    role:
+      statements:
+        - Effect: Allow
+          Action:
+            - logs:CreateLogGroup
+            - logs:CreateLogStream
+            - logs:PutLogEvents
+          Resource: '*'
+
+functions:
+  usersApi:
+    handler: index.handler
+    description: Handles GET /users and GET /users/{id}
+    events:
+
+      # GET /users
+      - http:
+          path: users
+          method: GET
+          cors: true
+
+      # GET /users/{id}
+      - http:
+          path: users/{id}
+          method: GET
+          cors: true
+
+plugins:
+  - serverless-offline          # local testing
+
+custom:
+  serverless-offline:
+    httpPort: 3000
+    host: localhost
+
+package:
+  individually: false
+  patterns:
+    - '!node_modules/**'
+    - '!.git/**'
+    - '!*.md'
+    - 'index.js'
+    - 'users.json'
+    - 'package.json'
